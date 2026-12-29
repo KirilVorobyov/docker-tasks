@@ -32,5 +32,11 @@ python3 publish.py DOCKERHUB_USER
 
 ## Посилання на образи (додати після публікації)
 
-- https://hub.docker.com/r/DOCKERHUB_USER/lifedays
-- https://hub.docker.com/r/DOCKERHUB_USER/nature-app
+## Docker Hub
+
+### Завдання 2 — Lifedays
+https://hub.docker.com/r/KirilVorobyov/lifedays
+
+### Завдання 3 — Nature App
+https://hub.docker.com/r/KirilVorobyov/nature-app
+
